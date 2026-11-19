@@ -24,12 +24,49 @@ const jsonLd = JSON.stringify({
       'Passionate and creative full-stack software engineer based in Netherland',
     sameAs: [
       'https://github.com/Maniramezanpour',
-      'https://linkedin.com/in/mani-ramezanpour',
+      'https://www.linkedin.com/in/mani-ramezanpour-618602449/',
       'https://twitter.com/manirmps',
       'https://instagram.com/manirmps',
     ],
   },
 });
+
+/* eslint-disable max-len */
+const careerChapters = [
+  {
+    period: '2021 – 2022',
+    title: 'Getting started',
+    paragraphs: [
+      'My path into software began in high school, where I majored in Software Development and Networking. What started as curiosity about how websites and networks actually work quickly turned into the thing I wanted to spend my time on, inside and outside the classroom.',
+      'In the summer of 2022 I joined Mehrotech accelerator as a front-end development intern. It was my first time writing code alongside a real team, with real reviews and deadlines, and it taught me that shipping something people use is very different from finishing an exercise.',
+    ],
+  },
+  {
+    period: '2023',
+    title: 'From games to backends',
+    paragraphs: [
+      'At Minis Studio I worked as a game and JavaScript developer, which sharpened my eye for interaction, feedback, and the small details that make something feel good to use.',
+      'Later that year I moved to the other side of the stack as a backend developer at Royan ICT, working on Tourino. Designing APIs and data models showed me how much of a product’s quality depends on the parts users never see.',
+    ],
+  },
+  {
+    period: '2024',
+    title: 'Growing as an engineer',
+    paragraphs: [
+      'As a software developer at 8thsense, Inc., I took on broader responsibilities across projects and learned to work comfortably in a distributed, international team.',
+      'In November 2024 I also started volunteering as a team manager and software developer for the Sampad association. Leading people, planning work, and supporting others to grow has become one of the most rewarding parts of my journey.',
+    ],
+  },
+  {
+    period: '2025 – Now',
+    title: 'A new chapter in the Netherlands',
+    paragraphs: [
+      'In 2025 I moved to the Netherlands to continue my studies at Twente Pathway College. Alongside my studies I worked as a contract software engineer at Pouyabash Co and then as a software engineering intern at QuickSports.',
+      'Since October 2025 I have been a backend developer intern at Sportmonks, where I work on the services behind a sports data API used by developers around the world. Today I’m focused on building reliable backend systems, growing my full-stack skills, and finding new ways to combine software with hardware and AI tooling.',
+    ],
+  },
+];
+/* eslint-enable max-len */
 
 export default function AboutPage() {
   return (
@@ -111,6 +148,49 @@ export default function AboutPage() {
             </p>
           </div>
         </div>
+      </Section>
+      <Section id={'career'} className={'gap-6'}>
+        <div className={'flex flex-col gap-2'}>
+          <p
+            className={
+              'text-xs font-semibold uppercase tracking-[0.2em] text-tertiary-txt'
+            }
+          >
+            Career
+          </p>
+          <h2 className={'text-2xl font-semibold tracking-tight'}>
+            How I got here
+          </h2>
+        </div>
+        <ol className={'flex flex-col gap-8'}>
+          {careerChapters.map((chapter) => (
+            <li
+              key={chapter.period}
+              className={cx(
+                'grid gap-2 tablet-md:grid-cols-[9rem_1fr] tablet-md:gap-8',
+              )}
+            >
+              <div className={'flex flex-col gap-1'}>
+                <p className={'text-3xs tabular-nums text-tertiary-txt'}>
+                  {chapter.period}
+                </p>
+                <h3 className={'font-medium text-primary-txt'}>
+                  {chapter.title}
+                </h3>
+              </div>
+              <div className={'flex flex-col gap-3'}>
+                {chapter.paragraphs.map((paragraph, index) => (
+                  <p
+                    key={index}
+                    className={'max-w-nice leading-relaxed text-secondary-txt'}
+                  >
+                    {paragraph}
+                  </p>
+                ))}
+              </div>
+            </li>
+          ))}
+        </ol>
       </Section>
       <Section
         id={'contact'}

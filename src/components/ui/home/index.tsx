@@ -151,6 +151,22 @@ export const Intro = () => {
               <span>Get in touch</span>
             </OutlinedLinkButton>
           </Magnetic>
+          <Magnetic>
+            <OutlinedLinkButton
+              title={'Learn more about me'}
+              href={'/about'}
+              className={'pr-3.5'}
+              data-umami-event={'Learn more'}
+            >
+              <Icon
+                className={'size-5'}
+                path={
+                  'M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z'
+                }
+              />
+              <span>Learn more</span>
+            </OutlinedLinkButton>
+          </Magnetic>
         </div>
         <SocialLinks className={'justify-start gap-1 -ml-2'} />
       </Reveal>

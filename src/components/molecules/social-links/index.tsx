@@ -39,7 +39,7 @@ export const SocialLinks = (props: ComponentProps<'ul'>) => {
       <li>
         <SocialLink
           title={'LinkedIn'}
-          href={'https://linkedin.com/in/mani-ramezanpour'}
+          href={'https://www.linkedin.com/in/mani-ramezanpour-618602449/'}
           iconPath={
             'M21 21v-7.2c0-2.4-2-4.4-4.4-4.4-1.1 0-2.5.7-3.1 1.8V9.7H9.7V21h3.8v-6.7c0-1 .8-1.9 1.9-1.9 1 0 1.9.8 1.9 1.9V21H21M5.3 7.6c1.3 0 2.3-1 2.3-2.3C7.6 4 6.5 3 5.3 3 4 3 3 4 3 5.3c0 1.2 1 2.3 2.3 2.3M7.2 21V9.7H3.4V21h3.8z'
           }

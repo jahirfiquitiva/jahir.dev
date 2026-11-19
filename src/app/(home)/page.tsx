@@ -16,7 +16,7 @@ const jsonLd = JSON.stringify({
     'A full-stack software engineer with 4+ years of hands-on experience in creating high-performance and scalable web applications.',
   sameAs: [
     'https://github.com/maniramezanpour',
-    'https://linkedin.com/in/mani-ramezanpour',
+    'https://www.linkedin.com/in/mani-ramezanpour-618602449/',
     'https://twitter.com/manirmps',
     'https://instagram.com/manirmps',
   ],
