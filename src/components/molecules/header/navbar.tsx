@@ -2,7 +2,6 @@
 
 import { motion } from 'framer-motion';
 
-import { Logo } from '@/components/atoms/logo';
 import type { TWComponentProps } from '@/utils/cx';
 import cx from '@/utils/cx';
 
@@ -66,27 +65,27 @@ export const Navbar = (props: NavbarProps) => {
       <NavLink
         title={'Mani Ramezanpour - Home Page'}
         href={'/'}
-        className={'gap-2.5 pl-1.5 hocus:bg-toolbar-highlight group/logo'}
+        className={'px-3 hocus:bg-toolbar-highlight group/logo'}
         aria-current={props.path === '/' ? 'page' : undefined}
       >
         <span
+          aria-hidden={'true'}
           className={cx(
-            'grid place-items-center size-8 rounded-full overflow-hidden',
-            'ring-1 ring-divider transition-transform duration-300',
-            'group-hover/logo:-rotate-6 group-hover/logo:scale-105',
+            'relative inline-flex items-baseline select-none',
+            'font-display text-[1.9rem] leading-none font-black font-condensed',
+            'transition-transform duration-300 ease-out',
+            'group-hover/logo:-rotate-6 group-hover/logo:scale-110',
           )}
         >
-          <Logo />
+          <span className={'text-primary-txt pr-0.5'}>M</span>
+          <span
+            className={cx(
+              'size-1.5 rounded-full bg-accent',
+              'transition-transform duration-300 group-hover/logo:scale-150',
+            )}
+          />
         </span>
-        <span
-          className={cx(
-            'whitespace-nowrap text-md tablet-sm:text-lg font-bold tracking-tight',
-            'text-primary-txt',
-          )}
-        >
-          Mani
-          <span className={'text-accent'}> Ramezanpour</span>
-        </span>
+        <span className={'sr-only'}>Mani Ramezanpour</span>
       </NavLink>
       <LinksList
         className={

@@ -6,9 +6,9 @@
   --color-toolbar: theme(colors.brand.500 / 5%);
   --color-toolbar-highlight: theme(colors.brand.600 / 8%);
 
-  --color-accent: theme('colors.brand.500');
-  --color-accent-dark: theme('colors.brand.600');
-  --color-on-accent: theme('colors.background');
+  --color-accent: #4d7c0f;
+  --color-accent-dark: #3f6212;
+  --color-on-accent: #ffffff;
 
   --color-primary-txt: theme('colors.dark');
   --color-secondary-txt: theme(colors.dark / 85%);
@@ -20,18 +20,18 @@
 
 html.dark {
   --color-background: theme('colors.dark');
-  --color-divider: theme(colors.brand.50 / 18%);
+  --color-divider: rgb(235 232 224 / 14%);
 
-  --color-toolbar: theme(colors.brand.300 / 8%);
-  --color-toolbar-highlight: theme(colors.brand.200 / 12%);
+  --color-toolbar: rgb(184 243 90 / 5%);
+  --color-toolbar-highlight: rgb(235 232 224 / 9%);
 
-  --color-accent: theme('colors.brand.300');
-  --color-accent-dark: theme('colors.brand.200');
-  --color-on-accent: theme('colors.background');
+  --color-accent: #b8f35a;
+  --color-accent-dark: #d4f98f;
+  --color-on-accent: #10120c;
 
-  --color-primary-txt: theme('colors.light');
-  --color-secondary-txt: theme(colors.light / 85%);
-  --color-tertiary-txt: theme(colors.light / 70%);
+  --color-primary-txt: #ebe8e0;
+  --color-secondary-txt: rgb(235 232 224 / 82%);
+  --color-tertiary-txt: rgb(235 232 224 / 64%);
 
   --opacity-tint-bg: 0.24;
   --opacity-tint-border: 0.48;

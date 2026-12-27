@@ -10,7 +10,6 @@ const jsonLd = JSON.stringify({
   url: 'https://manirmp.tech',
   image: 'https://manirmp.tech/opengraph-image',
   jobTitle: 'Software Engineer',
-  worksFor: { '@type': 'Organization', name: 'Sportmonks' },
   description:
     // eslint-disable-next-line max-len
     'A full-stack software engineer with 4+ years of hands-on experience in creating high-performance and scalable web applications.',

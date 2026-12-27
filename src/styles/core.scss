@@ -45,7 +45,7 @@ input[type='checkbox'] {
 }
 
 ::selection {
-  @apply bg-brand-500/25 dark:bg-brand-300/25;
+  background-color: color-mix(in srgb, var(--color-accent) 30%, transparent);
 }
 ::placeholder {
   @apply text-tertiary-txt opacity-100;
@@ -103,4 +103,66 @@ body article [id] {
 
 span[role='img'][aria-label] {
   @apply text-primary-txt;
+}
+
+/* == Home hero == */
+.hero-grid {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, var(--color-divider) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--color-divider) 1px, transparent 1px);
+  background-size: 5.5rem 5.5rem;
+  opacity: 0.35;
+  mask-image: radial-gradient(
+    ellipse 70% 60% at 70% 70%,
+    #000 10%,
+    transparent 75%
+  );
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 45% 55% at 92% 60%,
+    color-mix(in srgb, var(--color-accent) 9%, transparent),
+    transparent 70%
+  );
+}
+
+.hero-line {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.04em;
+}
+
+.hero-line > span {
+  display: block;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-line > span {
+    animation: hero-rise 1.1s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .hero-line + .hero-line > span {
+    animation-delay: 0.09s;
+  }
+}
+
+@keyframes hero-rise {
+  from {
+    transform: translateY(105%);
+  }
+}
+
+.font-condensed {
+  font-stretch: 62%;
+  font-variation-settings: 'wdth' 62;
 }

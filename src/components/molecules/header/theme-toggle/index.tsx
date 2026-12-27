@@ -5,6 +5,7 @@ import {
   ThemeAnimationType,
 } from 'react-theme-switch-animation';
 
+import { useTheme } from '@/providers/theme-provider';
 import cx from '@/utils/cx';
 
 import {
@@ -21,8 +22,16 @@ const moonPath =
   'M12.3 22a10 10 0 0 1-2.94-19.56 1 1 0 0 1 1.2 1.38 7.5 7.5 0 0 0 9.62 9.62 1 1 0 0 1 1.38 1.2A10 10 0 0 1 12.3 22Z';
 
 export default function ThemeToggle() {
+  const { theme, isDark, setTheme } = useTheme();
+  // Drive the animation from next-themes so the dark default is respected
+  // (the library otherwise assumes light until localStorage says dark).
   const { ref, toggleSwitchTheme } = useModeAnimation({
     animationType: ThemeAnimationType.CIRCLE,
+    isDarkMode: theme === 'light' ? false : isDark || theme === 'dark',
+    onDarkModeChange: (dark) => {
+      document.documentElement.classList.toggle('dark', dark);
+      setTheme?.(dark ? 'dark' : 'light');
+    },
   });
 
   // Icons swap through the `dark` class rather than hook state,

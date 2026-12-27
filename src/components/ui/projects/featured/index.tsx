@@ -1,7 +1,8 @@
 import { Icon } from '@/components/atoms/icon';
 import { OutlinedLinkButton } from '@/components/atoms/link-button';
 import { Section } from '@/components/atoms/section';
-import { StaggerItem, StaggerList } from '@/components/motion/reveal';
+import { Reveal } from '@/components/motion/reveal';
+import { BentoGrid } from '@/components/ui/bento-grid';
 import { projects as allProjects } from '@/content';
 import { getColoredTextClasses } from '@/utils/colored-text';
 
@@ -39,13 +40,17 @@ export const FeaturedProjects = () => {
           <span>View all</span>
         </OutlinedLinkButton>
       </div>
-      <StaggerList className={'grid grid-cols-1 gap-3 mobile-lg:grid-cols-2'}>
+      <BentoGrid
+        className={
+          'gap-3 mobile-lg:grid-cols-2 md:auto-rows-[16rem] md:grid-cols-2'
+        }
+      >
         {featuredProjects.map((project) => (
-          <StaggerItem key={project.name}>
+          <Reveal key={project.name} className={'h-full'}>
             <ProjectCard project={project} compact />
-          </StaggerItem>
+          </Reveal>
         ))}
-      </StaggerList>
+      </BentoGrid>
     </Section>
   );
 };

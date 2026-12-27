@@ -81,7 +81,7 @@ export const Footer = () => {
               </span>
             </span>
           </Description>
-          <SocialLinks className={'justify-start gap-1 -ml-2.5'} />
+          <SocialLinks className={'justify-start gap-1 -ml-2.5'} showYouTube />
         </Details>
         {linksGroups.map((group) => {
           return (

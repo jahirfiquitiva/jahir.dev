@@ -4,12 +4,11 @@ import { SocialLinks } from '@/components/molecules/social-links';
 import { Activity } from '@/components/ui/about/activity';
 import { Education } from '@/components/ui/about/education';
 import { Experience } from '@/components/ui/about/experience';
+import { Gallery } from '@/components/ui/about/gallery';
 import { Skills } from '@/components/ui/about/skills';
 import { Volunteering } from '@/components/ui/about/volunteering';
 import cx from '@/utils/cx';
 import { createMetadata } from '@/utils/metadata';
-
-import Photo from './photo';
 
 const jsonLd = JSON.stringify({
   '@context': 'https://schema.org',
@@ -63,7 +62,7 @@ const careerChapters = [
     title: 'A new chapter in the Netherlands',
     paragraphs: [
       'In 2025 I moved to the Netherlands to continue my studies at Twente Pathway College. Alongside my studies I worked as a contract software engineer at Pouyabash Co and then as a software engineering intern at QuickSports.',
-      'Since October 2025 I have been a backend developer intern at Sportmonks, where I work on the services behind a sports data API used by developers around the world. Today I’m focused on building reliable backend systems, growing my full-stack skills, and finding new ways to combine software with hardware and AI tooling.',
+      'From October 2025 to December 2026 I was a backend developer intern at Sportmonks, where I worked on the services behind a sports data API used by developers around the world. Today I’m focused on building reliable backend systems, growing my full-stack skills, and finding new ways to combine software with hardware and AI tooling.',
     ],
   },
 ];
@@ -123,7 +122,7 @@ export default function AboutPage() {
             Education <span aria-hidden={'true'}>↓</span>
           </Link>
         </div>
-        <Photo />
+        <Gallery />
         <div className={'grid gap-6 tablet-md:grid-cols-2 tablet-md:gap-10'}>
           <div className={'flex flex-col gap-3'}>
             <h2 className={'text-lg font-semibold'}>Thoughtful engineering</h2>

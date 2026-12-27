@@ -28,6 +28,7 @@ const breakpoints = {
   'tablet-sm': '596px',
   'tablet-md': '768px',
   desktop: '960px',
+  'desktop-lg': '1280px',
 };
 
 const colors = [
@@ -135,7 +136,8 @@ const config: Config = {
           ['var(--font-manrope)', 'Manrope', ...sansFontFamily],
           { fontFeatureSettings: "'calt' 1, 'zero' 1, 'dlig' 1" },
         ],
-        mono: ['monospace', ...fontFamily.mono],
+        display: ['var(--font-display)', 'Impact', ...fontFamily.sans],
+        mono: ['var(--font-mono)', 'monospace', ...fontFamily.mono],
       },
       lineHeight: {
         relaxed: '1.75',

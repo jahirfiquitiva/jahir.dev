@@ -2,6 +2,7 @@ import eightsense from '@/assets/images/experience/8thsense_logo.jpeg';
 import mehrotech from '@/assets/images/experience/mehrotech.jpeg';
 import minis from '@/assets/images/experience/minis.avif';
 import pouyabash from '@/assets/images/experience/pouyabash.jpeg';
+import quicksport from '@/assets/images/experience/quicksport.jpg';
 import sportmonks from '@/assets/images/experience/sportmonks.webp';
 import tourino from '@/assets/images/experience/tourio-logo.png';
 import { Icon } from '@/components/atoms/icon';
@@ -20,6 +21,7 @@ const experience: Array<ExperienceRecord> = [
     company: 'Sportmonks',
     position: 'Backend developer (Internship)',
     from: 'Oct 2025',
+    until: 'Dec 2026',
     link: 'https://www.sportmonks.com/',
     image: sportmonks,
     color: '#1BB566',
@@ -29,8 +31,9 @@ const experience: Array<ExperienceRecord> = [
     position: 'Software engineer (Internship)',
     from: 'Aug 2025',
     until: 'Oct 2025',
-    link: 'https://www.linkedin.com/search/results/companies/?keywords=quicksports',
-    color: '#356AC4',
+    link: 'https://www.linkedin.com/company/thequicksport/',
+    image: quicksport,
+    color: '#1A7FEF',
   },
   {
     company: 'Pouyabash Co',

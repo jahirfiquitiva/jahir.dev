@@ -26,7 +26,7 @@ const defaultContextState: ThemeContextValue = {
 const ThemeContext = createContext<ThemeContextValue>(defaultContextState);
 
 export const ThemeProvider = (props: PropsWithChildren) => {
-  const { theme = 'system', resolvedTheme, setTheme } = useNextTheme();
+  const { theme = 'dark', resolvedTheme, setTheme } = useNextTheme();
 
   useEffect(() => {
     colorMetaTags.forEach((tag) => {

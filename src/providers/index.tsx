@@ -10,7 +10,8 @@ export function Providers(props: PropsWithChildren) {
   return (
     <NextThemeProvider
       attribute={'class'}
-      defaultTheme={'system'}
+      defaultTheme={'dark'}
+      enableSystem={false}
       enableColorScheme
       disableTransitionOnChange
     >
