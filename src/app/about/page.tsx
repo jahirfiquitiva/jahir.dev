@@ -27,7 +27,6 @@ const jsonLd = JSON.stringify({
       'https://github.com/Maniramezanpour',
       'https://www.linkedin.com/in/mani-ramezanpour-618602449/',
       'https://twitter.com/manirmps',
-      'https://instagram.com/manirmps',
     ],
   },
 });
