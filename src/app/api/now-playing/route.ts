@@ -36,7 +36,7 @@ const mapTrackData = (track?: Track | null): ReadableTrack | null => {
 const spotifyResponse = (data: unknown) =>
   NextResponse.json(data, {
     headers: {
-      'cache-control': 'public, s-maxage=60, stale-while-revalidate=30',
+      'cache-control': 'public, s-maxage=20, stale-while-revalidate=10',
     },
   });
 
