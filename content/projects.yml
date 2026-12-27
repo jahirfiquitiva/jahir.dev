@@ -2,6 +2,7 @@
   name: NATE Hannover
   description: Custom WordPress theme and plugin development for NATE Hannover, a music and nightlife venue
   icon: nate-hannover.svg
+  preview: previews/nate-hannover-home.jpg
   url: https://nate-hannover.de/
   color: '#171717'
 
@@ -47,6 +48,7 @@
   name: ShapeFormer – Software
   description: Python/Flask web controller that runs on a Raspberry Pi and starts and stops ShapeFormer cycles on the Arduino over serial
   icon: /shapeformer-web.png
+  preview: previews/shapeformer-web-home.jpg
   url: https://shape-former-web-ui.vercel.app
   color: '#0f766e'
   darkColor: '#2dd4bf'

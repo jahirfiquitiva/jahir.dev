@@ -2,11 +2,10 @@ import { Icon } from '@/components/atoms/icon';
 import { OutlinedLinkButton } from '@/components/atoms/link-button';
 import { Section } from '@/components/atoms/section';
 import { Reveal } from '@/components/motion/reveal';
-import { BentoGrid } from '@/components/ui/bento-grid';
 import { projects as allProjects } from '@/content';
 import { getColoredTextClasses } from '@/utils/colored-text';
 
-import { ProjectCard } from './project-card';
+import { ProjectList } from './project-list';
 
 const FEATURED_COUNT = 4;
 
@@ -40,17 +39,9 @@ export const FeaturedProjects = () => {
           <span>View all</span>
         </OutlinedLinkButton>
       </div>
-      <BentoGrid
-        className={
-          'gap-3 mobile-lg:grid-cols-2 md:auto-rows-[16rem] md:grid-cols-2'
-        }
-      >
-        {featuredProjects.map((project) => (
-          <Reveal key={project.name} className={'h-full'}>
-            <ProjectCard project={project} compact />
-          </Reveal>
-        ))}
-      </BentoGrid>
+      <Reveal>
+        <ProjectList projects={featuredProjects} />
+      </Reveal>
     </Section>
   );
 };
