@@ -5,6 +5,7 @@ import { Activity } from '@/components/ui/about/activity';
 import { Education } from '@/components/ui/about/education';
 import { Experience } from '@/components/ui/about/experience';
 import { Skills } from '@/components/ui/about/skills';
+import { Volunteering } from '@/components/ui/about/volunteering';
 import cx from '@/utils/cx';
 import { createMetadata } from '@/utils/metadata';
 
@@ -217,6 +218,7 @@ export default function AboutPage() {
       <Skills />
       <Education />
       <Experience />
+      <Volunteering />
       <Activity />
       <script type={'application/ld+json'} suppressHydrationWarning>
         {jsonLd}

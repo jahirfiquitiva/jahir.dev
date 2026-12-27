@@ -1,4 +1,5 @@
 import { Icon } from '@/components/atoms/icon';
+import { Link } from '@/components/atoms/link';
 import { LinkButton } from '@/components/atoms/link-button';
 import { Section } from '@/components/atoms/section';
 import { StaggerItem, StaggerList } from '@/components/motion/reveal';
@@ -51,6 +52,34 @@ export const ProjectsList = (props: ProjectsListProps) => {
           </LinkButton>
         ) : null}
       </div>
+      {!props.featuredOnly && (
+        <aside
+          aria-label={'Note about project availability'}
+          className={cx(
+            'flex items-start gap-3 p-4 rounded-2.5',
+            'border border-divider bg-toolbar',
+          )}
+        >
+          <Icon
+            className={'size-5 shrink-0 mt-0.5 text-accent'}
+            path={
+              // eslint-disable-next-line max-len
+              'M11,9H13V7H11M12,20C7.59,20 4,16.41 4,12C4,7.59 7.59,4 12,4C16.41,4 20,7.59 20,12C20,16.41 16.41,20 12,20M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M11,17H13V11H11V17Z'
+            }
+          />
+          <p className={'text-sm text-secondary-txt'}>
+            <strong className={'font-medium text-primary-txt'}>
+              Some projects may no longer load.
+            </strong>{' '}
+            A few were built for clients whose contracts have ended, and others
+            have since been taken offline. If a link doesn&apos;t work,{' '}
+            <Link title={'Contact Mani'} href={'/about#contact'}>
+              get in touch
+            </Link>{' '}
+            and I&apos;ll happily tell you more about the project.
+          </p>
+        </aside>
+      )}
       <StaggerList>
         {filteredProjects.map((project) => (
           <StaggerItem key={project.name}>

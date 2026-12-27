@@ -10,7 +10,7 @@ import { ExperienceItem } from './exp.styles';
 export interface ExperienceItemProps {
   company: string;
   position: string;
-  from: string;
+  from?: string;
   until?: string;
   link: string;
   color: string;
@@ -63,9 +63,11 @@ export const ExpItem = (props: ExperienceItemProps) => {
         )}
       </span>
       <div data-exp-content className={'flex flex-col flex-1'}>
-        <p className={'tabular-nums line-clamp-1 text-3xs text-tertiary-txt'}>
-          <span>{props.from}</span> – <span>{props.until || 'Present'}</span>
-        </p>
+        {props.from && (
+          <p className={'tabular-nums line-clamp-1 text-3xs text-tertiary-txt'}>
+            <span>{props.from}</span> – <span>{props.until || 'Present'}</span>
+          </p>
+        )}
         <p
           className={cx(
             'line-clamp-1 font-medium text-primary-txt',

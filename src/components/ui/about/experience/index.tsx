@@ -2,7 +2,6 @@ import eightsense from '@/assets/images/experience/8thsense_logo.jpeg';
 import mehrotech from '@/assets/images/experience/mehrotech.jpeg';
 import minis from '@/assets/images/experience/minis.avif';
 import pouyabash from '@/assets/images/experience/pouyabash.jpeg';
-import sampad from '@/assets/images/experience/sampad.jpeg';
 import sportmonks from '@/assets/images/experience/sportmonks.webp';
 import tourino from '@/assets/images/experience/tourio-logo.png';
 import { Icon } from '@/components/atoms/icon';
@@ -40,14 +39,6 @@ const experience: Array<ExperienceRecord> = [
     until: 'Jul 2025',
     link: 'https://pouyabash.com/',
     image: pouyabash,
-    color: '#4C4C59',
-  },
-  {
-    company: 'Association Manager (Volunteer working).',
-    position: 'Team Manager, Software developer',
-    from: 'Nov 2024',
-    link: 'https://sampad.school/',
-    image: sampad,
     color: '#4C4C59',
   },
   {
