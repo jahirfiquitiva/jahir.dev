@@ -26,6 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'blog',
     'donate',
     'projects',
+    'lab',
     'uses',
     'colophon',
   ].map((route) => ({
