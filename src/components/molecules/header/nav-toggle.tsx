@@ -8,7 +8,9 @@ const NavToggleButton = tw.button`
   min-w-11
   p-2
   rounded-full
-  transition
+  transition-transform
+  duration-300
+  ease-out
   hocus:bg-toolbar-highlight
   group/nav-toggle
   [--move:0.3125rem]
@@ -23,8 +25,9 @@ const MenuLine = tw.span.attrs({ 'aria-hidden': true })`
   h-0.5
   rounded-full
   bg-secondary-txt
-  transition
+  transition-transform
   duration-300
+  ease-out
   group-hocus/nav-toggle:bg-primary-txt
 `;
 

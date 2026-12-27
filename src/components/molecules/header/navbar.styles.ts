@@ -22,8 +22,9 @@ export const Nav = tw.nav.attrs({ style: { maxWidth: MAX_SITE_WIDTH } })`
   grid
   grid-cols-[auto_1fr]
   grid-rows-[auto_1fr]
-  transition-[box-shadow,background-color,border-radius]
+  transition-[box-shadow,background-color,border-radius,transform]
   duration-300
+  ease-out
   shadow-none
   shadow-brand-950/10
   dark:shadow-black/40
@@ -37,8 +38,9 @@ export const Nav = tw.nav.attrs({ style: { maxWidth: MAX_SITE_WIDTH } })`
   before:absolute
   before:inset-0
   before:rounded-[inherit]
-  before:bg-[linear-gradient(to_bottom,_var(--color-toolbar-highlight),_transparent_70%)]
-  before:opacity-60
+
+  hover:shadow-lg
+  hover:translate-y-[-2px]
 `;
 
 export const elevatedNavClasses = `
@@ -79,6 +81,8 @@ export const LinksList = tw.ol`
   tablet-sm:flex-row
   tablet-sm:justify-end
   max-tablet-sm:col-span-2
+  group-hover:opacity-100
+  group-hover:visible
 `;
 
 export const NavLink = tw(Link)`
@@ -90,6 +94,8 @@ export const NavLink = tw(Link)`
   px-3.5 py-1.5 rounded-full
   flex items-center
   transition-colors duration-200
+  transition-transform duration-200 ease-out
+  hover:scale-105
 `;
 
 export const NavItem = tw.li`
@@ -97,16 +103,16 @@ export const NavItem = tw.li`
   max-tablet-sm:border-b
   max-tablet-sm:border-divider
   max-tablet-sm:last-of-type:border-none
+  transition-colors duration-200
+  hover:text-primary-txt
 `;
 
 export const NavIndicator = tw.span`
   absolute
   inset-0
   rounded-full
-  bg-toolbar-highlight
-  ring-1
-  ring-inset
-  ring-divider
+  bg-transparent
+  ring-0
 `;
 
 export const NavPageLink = tw(NavLink)`
