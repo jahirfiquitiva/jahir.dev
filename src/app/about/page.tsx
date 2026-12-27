@@ -2,6 +2,7 @@ import { Link } from '@/components/atoms/link';
 import { Section } from '@/components/atoms/section';
 import { SocialLinks } from '@/components/molecules/social-links';
 import { Activity } from '@/components/ui/about/activity';
+import { Contributions } from '@/components/ui/about/contributions';
 import { Education } from '@/components/ui/about/education';
 import { Experience } from '@/components/ui/about/experience';
 import { Gallery } from '@/components/ui/about/gallery';
@@ -218,6 +219,7 @@ export default function AboutPage() {
       <Education />
       <Experience />
       <Volunteering />
+      <Contributions />
       <Activity />
       <script type={'application/ld+json'} suppressHydrationWarning>
         {jsonLd}
